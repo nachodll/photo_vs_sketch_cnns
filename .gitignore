@@ -1,0 +1,9 @@
+data/
+__pycache__/
+.venv/
+.DS_Store
+*.pt
+a.txt
+output-20261208T095446Z-1-001.zip
+output/*
+outputs/*
